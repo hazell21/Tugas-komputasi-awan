@@ -1,0 +1,17 @@
+{
+  "name": "labloan-backend",
+  "version": "1.0.0",
+  "description": "HTTP REST API backend for LabLoan equipment lending application",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
