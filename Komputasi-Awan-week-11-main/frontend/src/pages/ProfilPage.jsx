@@ -4,9 +4,10 @@ import { Box, ArrowLeft } from 'lucide-react';
 // foto: taruh file di frontend/public/foto/ lalu tulis '/foto/namafile.jpg'.
 // Kalau foto dikosongkan (''), otomatis tampil inisial nama.
 const anggota = [
-  { nama: 'Nama Anggota 1', nim: '103012xxxxxx', peran: 'Front-End Developer', foto: '' },
-  { nama: 'Nama Anggota 2', nim: '103012xxxxxx', peran: 'Back-End Developer', foto: '' },
-  { nama: 'Nama Anggota 3', nim: '103012xxxxxx', peran: 'UI/UX Designer', foto: '' }
+  { nama: 'Hasel Admaja', nim: '103012400142', peran: 'Front-End Developer', foto: '' },
+  { nama: 'Mochamad Zeidane Dhava Dwiputra', nim: '103012400038', peran: 'Back-End Developer', foto: '' },
+  { nama: 'Alnajwan Ksatria Davianto', nim: '103012430006', peran: 'Back-End Developer', foto: '' },
+  { nama: 'Arsha Athallah Putra Satya', nim: '103012400142', peran: 'UI/UX Designer', foto: '' }
 ];
 
 function inisial(nama) {
